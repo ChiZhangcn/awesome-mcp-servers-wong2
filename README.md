@@ -133,6 +133,7 @@ Official integrations are maintained by companies building production ready MCP 
 - **[Firecrawl](https://github.com/mendableai/firecrawl-mcp-server)** - Extract web data with [Firecrawl](https://firecrawl.dev)
 - **[Fireproof](https://github.com/fireproof-storage/mcp-database-server)** - Immutable ledger database with live synchronization
 - **[FlyonUI](https://github.com/themeselection/flyonui-mcp)** - Build modern, production-ready UI blocks, components, and landing pages in minutes.
+- **[Fontsona](https://fontsona.ai/docs/)** - Apply your licensed fonts and saved type presets in AI-made pages, slides, and documents — returning checked CSS matched across nine scripts (Latin, CJK, Arabic, Devanagari, Cyrillic, Thai), with glyph coverage and licence embedding checks at [Fontsona](https://fontsona.ai).
 - **[Fulcra Context](https://github.com/fulcradynamics/fulcra-context-mcp)** - Fulcra Context MCP server for accessing your personal health, workouts, sleep, location, and more, all privately. Built around [Context by Fulcra](https://www.fulcradynamics.com/).
 - **[Gcore Cloud](https://github.com/G-Core/gcore-mcp-server)** - Gcore's Cloud Official MCP Server
 - **[GitHub](https://github.com/github/github-mcp-server)** - GitHub's official MCP Server
